@@ -4,6 +4,11 @@ updates:
     directory: "/"
     ignore:
       - dependency-name: "org.jetbrains.kotlin:kotlin-compiler-embeddable"
+    groups:
+      kotlin:
+        patterns:
+          - "org.jetbrains.kotlin.jvm*"
+          - "org.jetbrains.kotlin.plugin.spring*"
     schedule:
       interval: "daily"
       time: "17:00"
